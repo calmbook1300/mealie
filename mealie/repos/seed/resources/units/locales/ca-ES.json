@@ -47,6 +47,18 @@
         "description": "",
         "abbreviation": "ml"
     },
+    "centiliter": {
+        "name": "centilitre",
+        "plural_name": "centilitres",
+        "description": "",
+        "abbreviation": "cl"
+    },
+    "deciliter": {
+        "name": "decilitre",
+        "plural_name": "decilitres",
+        "description": "",
+        "abbreviation": "dl"
+    },
     "liter": {
         "name": "litre/s",
         "plural_name": "litres",

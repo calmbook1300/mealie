@@ -6,7 +6,7 @@
         "abbreviation": "žlič"
     },
     "tablespoon": {
-        "name": "žlica",
+        "name": "velika žlica",
         "plural_name": "žlice",
         "description": "",
         "abbreviation": "žlic"
@@ -46,6 +46,18 @@
         "plural_name": "mililitri",
         "description": "",
         "abbreviation": "ml"
+    },
+    "centiliter": {
+        "name": "centilitar",
+        "plural_name": "centilitara",
+        "description": "",
+        "abbreviation": "cl"
+    },
+    "deciliter": {
+        "name": "deciliter",
+        "plural_name": "deciliters",
+        "description": "",
+        "abbreviation": "dl"
     },
     "liter": {
         "name": "litra",

@@ -47,6 +47,18 @@
         "description": "",
         "abbreviation": "ml"
     },
+    "centiliter": {
+        "name": "εκατοστόλιτρο",
+        "plural_name": "εκατοστόλιτρα",
+        "description": "",
+        "abbreviation": "cl"
+    },
+    "deciliter": {
+        "name": "δεκατόλιτρο",
+        "plural_name": "δεκατόλιτρα",
+        "description": "",
+        "abbreviation": "dl"
+    },
     "liter": {
         "name": "λίτρο",
         "plural_name": "λίτρα",

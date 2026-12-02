@@ -47,6 +47,18 @@
         "description": "",
         "abbreviation": "מ\"ל"
     },
+    "centiliter": {
+        "name": "סנטיליטר",
+        "plural_name": "סנטיליטרים",
+        "description": "",
+        "abbreviation": "ס״ל"
+    },
+    "deciliter": {
+        "name": "deciliter",
+        "plural_name": "deciliters",
+        "description": "",
+        "abbreviation": "dl"
+    },
     "liter": {
         "name": "ליטר",
         "plural_name": "ליטרים",
